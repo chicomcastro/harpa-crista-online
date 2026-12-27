@@ -54,7 +54,7 @@
 
   const publicado = $derived(versao.youtube_id && versao.publicado_em && versao.publicado_em <= new Date().toISOString().slice(0, 10));
   const descricao = $derived(
-    `Partitura de ${nome} (hino ${song.number} da Harpa Cristã) para ${rotulo}: PDF grátis e vídeo com a partitura.` +
+    `Partitura de ${nome} (hino ${song.number} da Harpa Cristã) para ${rotulo}: ${versao.pdf_url ? 'PDF grátis e ' : ''}vídeo com a partitura.` +
     (outras.length ? ` Também para ${outras.map(o => o.rotulo.toLowerCase()).join(', ')}.` : '')
   );
   const jsonLd = $derived(JSON.stringify([

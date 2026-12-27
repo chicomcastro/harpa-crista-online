@@ -84,7 +84,7 @@
           { icon: 'cloud_off', title: 'Funciona sem internet', body: 'Depois que você abre pela primeira vez, ele continua funcionando mesmo sem sinal. Igreja no interior? Sem problema.' },
           { icon: 'queue_music', title: 'Monte a ordem do culto', body: 'Organize os hinos da semana e envie o link pra equipe. Não precisa criar conta.' },
           { icon: 'present_to_all', title: 'Projete no telão', body: 'Letra gigante, fundo escuro, um verso de cada vez. O coro já aparece sozinho.' },
-          { icon: 'library_music', title: 'Partitura por instrumento', body: 'Violino, trompete, trombone, violoncelo e arranjos de quarteto — para ler na tela ou baixar em PDF.' },
+          { icon: 'library_music', title: 'Partitura por instrumento', body: 'Violino, trompete, trombone, violoncelo e outros, para ler na tela ou baixar em PDF. E arranjos de quarteto em vídeo.' },
           { icon: 'favorite', title: 'Seus hinos favoritos', body: 'Marque os que você mais canta. Ficam salvos no seu celular.' },
           { icon: 'image', title: 'Compartilhe como imagem', body: 'Transforme qualquer verso numa imagem bonita pra enviar no WhatsApp ou postar nos Stories.' },
           { icon: 'dark_mode', title: 'Modo escuro', body: 'Mais confortável pra ler à noite ou em ambientes sem muita luz.' },
